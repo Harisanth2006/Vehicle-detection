@@ -1,0 +1,4 @@
+train: F:\hari\ml\vh_train\v_data\train
+val: F:\hari\ml\vh_train\v_data\valid
+nc: 3
+names: ['Bike','Car','BUS']
